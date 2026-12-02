@@ -1,0 +1,5 @@
+Muestra: 17 artículos. Casos comparables: 15. E246 y E309 carecen de segunda codificación.
+Ámbito: 15 acuerdos. Frecuencias en ambas fichas: imagen y video 6, archivos y dispositivos 3, redes y registros 3, texto y comunicaciones 2, audio 1. Acuerdo esperado = (36+9+9+4+1)/225 = 59/225.
+Calidad: 9 acuerdos. Primera ficha: 9 alta, 6 media. Segunda ficha: 15 alta. Acuerdo esperado = 9/15.
+Acuerdo observado global: 24/30 = 0,80. Acuerdo esperado global, dando igual peso a los dos criterios: (59/225 + 9/15)/2 = 97/225.
+Kappa global estratificado por criterio = (0,80 - 97/225)/(1 - 97/225) = 0,6484375, redondeado a 0,65.
